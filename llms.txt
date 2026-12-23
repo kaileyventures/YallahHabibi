@@ -18,6 +18,17 @@ Yallah Habibi is a creative web developer, vibe coder, and prompt engineer opera
 ## Service Regions (Worldwide)
 - **Global:** Remote digital projects delivered worldwide (US, UK, UAE, Europe, India & globally).
 
+## Projects (live)
+- **0megle** (https://0megle.pages.dev): anonymous one-to-one stranger chat with interest/language matching and server-side abuse blocking.
+- **Kangafile** (https://kaileyventures.github.io/kangafile/): peer-to-peer browser file transfer, nothing uploaded to a server.
+- **File Packer** (https://kaileyventures.github.io/file-packer/): packs files into a single HTML file.
+- **BudgetTripGuide** (https://budgettripguide.pages.dev): budget-first travel planner, 49 cities.
+- **The Disposable Depot** (https://thedisposabledepot.in): website and brand work for a Jalandhar wholesale/retail business.
+- **Open source**: 21 merged pull requests, including TwinDesk, fizzdoc and qrdx (https://github.com/kaileyventures).
+
+## Hiring
+Available for landing pages, web tools and MVPs. Contact: hi@yallahhabibi.is-a.dev or Telegram @YallahHabibi.
+
 ## Core Capabilities & Specializations
 - **Creative Web Development:** Semantic HTML5, modern vanilla CSS, lightweight Vanilla JavaScript (zero bloat, near 100 PageSpeed scores).
 - **Vibe Coding & AI Prompt Engineering:** Steering modern LLMs (Claude, ChatGPT, Gemini, Cursor) to ship working, polished digital products with high speed and visual taste.
