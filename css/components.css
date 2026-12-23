@@ -159,7 +159,7 @@
 .agent:nth-child(even) .ico .f {
   fill: #fff;
 }
-.agent:hover .ico svg {
+.agent:hover .ico svg, .agent:hover .ico img {
   animation: wig .4s ease;
 }
 @keyframes wig {
