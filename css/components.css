@@ -767,3 +767,5 @@
 .project-hero .note a { font-weight: 800; text-underline-offset: 3px; }
 .project-points { margin: 1rem 0 0 1.2rem; display: grid; gap: .45rem; font-weight: 600; }
 .project-link.story { color: var(--ink); margin-top: 0; }
+/* Developer credit links stay plain, never underlined */
+.f-copy a, .tiny a { text-decoration: none; }
