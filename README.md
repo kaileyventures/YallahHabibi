@@ -46,6 +46,10 @@ Even chaotic vibe-code deserves pristine modular elegance. Zero bloat, zero heav
 ```text
 YallahHabibi/
 ├── index.html                 # Semantic HTML5 + loads script.js via ES Modules
+├── projects/                  # 7 project story pages (clean URLs, sarcasm included)
+├── images/                    # Muse logo, pink with a black border, obviously
+├── sitemap.xml                # 9 URLs, submitted to Google, Google is thinking about it
+├── llms.txt                   # For the robots reading this instead of humans
 ├── favicon.svg                # Dynamic SVG favicon (swaps on tab switch)
 ├── style.css                  # Master CSS orchestrator (@import bundle)
 ├── script.js                  # Main JS entrypoint (imports & triggers ES modules)
@@ -68,11 +72,30 @@ YallahHabibi/
 
 #### Why This Architecture?
 * **Zero Build Step:** Runs out of the box in any browser using native ES Modules (`type="module"`).
-* **High Maintainability:** Want to tweak the squashable bug? Open [playground.js](file:///h:/My%20Drive/Dev%20Work/YallahHabibi/js/playground.js) or [animations.css](file:///h:/My%20Drive/Dev%20Work/YallahHabibi/css/animations.css). Want to tweak lie confessions? Open [quotes.js](file:///h:/My%20Drive/Dev%20Work/YallahHabibi/js/quotes.js).
+* **High Maintainability:** Want to tweak the squashable bug? Open `js/playground.js` or `css/animations.css`. Want to tweak lie confessions? Open `js/quotes.js`.
 * **Mobile First & Responsive:** Fluid auto-fitting, zero horizontal overflow, and notch-safe areas (`env(safe-area-inset-*)`).
 * **A11y & Performance:** Fully honors `prefers-reduced-motion` and leverages lightweight CSS transitions and `IntersectionObserver`.
 
 ---
+
+---
+
+### 🚀 Projects (Yes, I Actually Ship Things)
+
+Shocking, I know. Behind the jokes there is actual work, live in production, built at 3 AM and somehow still standing.
+
+| Project | The Crime Scene |
+| :--- | :--- |
+| [The Disposable Depot](https://thedisposabledepot.in/) | An actual business. With rent. Customers who pay in money, not exposure. Still alive since January 2025. Do not ask me how. |
+| [File Packer](https://kaileyventures.github.io/file-packer/) | Zip files are for people with patience. Everything stuffed into one HTML file. They click, it opens, you look competent. |
+| [Kangafile](https://kaileyventures.github.io/kangafile/) | Google Drive was too mainstream. Your file walks browser to browser like it pays rent. Even my office firewall could not stop it. |
+| [BudgetTripGuide](https://budgettripguide.pages.dev/) | 49 cities for wallets that cry in public. Free places first. You do not summer in Switzerland. |
+| [Cohort Report](https://cohortreport.pages.dev/) | Who came back, who ghosted the hospital. Hospitals pay suits lakhs for this. I made a page at 3 AM. |
+| [AiXL](https://aixl.pages.dev/) | Excel finally listens to me, unlike everyone else. Plain words in, formulas out, disgusting data cleaned. |
+| [0megle](https://0megle.pages.dev/) | Omegle died and left a generation with nobody to disappoint. I rebuilt the chaos. Creeps get banned so I never read their poetry. |
+| [Open source](https://github.com/kaileyventures) | Strangers reviewed my code in public. Merged it anyway. 21 times. |
+
+Each project has its own story page on the site, because one page of sarcasm was apparently not enough. Start at [yallahhabibi.is-a.dev/#projects](https://yallahhabibi.is-a.dev/#projects).
 
 ### 🎪 Certified Circus Features
 
@@ -170,6 +193,7 @@ YallahHabibi/
 
 | Teammate | Official Title | Confidential Duty |
 | :---: | :--- | :--- |
+| 〰️ **Muse** | Daily Driver | Hired because it was free. Promoted because it actually works. Runs my projects, my reports and half my life, while I pretend to supervise. |
 | 🧠 **Claude** | Chief Philosophy Officer | Does the heavy thinking. I take 100% of the glory. |
 | ♊ **Gemini** | VP of Second Opinions | Consulted when Claude says *"bro, that's a terrible idea"*. |
 | 💬 **ChatGPT** | Senior PR Rep | The one mom knows. Solid, chatty, occasionally confidently wrong. |
