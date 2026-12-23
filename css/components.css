@@ -769,8 +769,10 @@
 .project-link.story { color: var(--ink); margin-top: 0; }
 /* Developer credit links stay plain, never underlined */
 .f-copy a, .tiny a { text-decoration: none; }
-.project-hero h1 { font-size: clamp(2.2rem, 8.5vw, 6.5rem); overflow-wrap: anywhere; }
+.project-hero h1 { font-size: clamp(1.9rem, 7vw, 5.4rem); overflow-wrap: normal; word-break: normal; }
 .oss-list { list-style: none; margin: .9rem 0 .4rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: .5rem .9rem; }
 .oss-list li { display: flex; flex-direction: column; border: 2px solid var(--ink); background: var(--paper, #fff8ec); padding: .45rem .6rem; box-shadow: 3px 3px 0 var(--ink); }
 .oss-list b { font-size: 1rem; }
 .oss-list span { font-size: .85rem; opacity: .75; }
+.project-hero .note { position: relative; z-index: 5; }
+.project-hero .note a { pointer-events: auto; cursor: pointer; }
