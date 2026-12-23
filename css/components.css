@@ -769,3 +769,4 @@
 .project-link.story { color: var(--ink); margin-top: 0; }
 /* Developer credit links stay plain, never underlined */
 .f-copy a, .tiny a { text-decoration: none; }
+.project-hero h1 { font-size: clamp(2.2rem, 8.5vw, 6.5rem); overflow-wrap: anywhere; }
