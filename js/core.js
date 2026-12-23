@@ -35,7 +35,7 @@ export function initCore() {
   const runMsg = document.getElementById('runmsg');
   if (runawayBtn && runMsg) {
     const lines = [
-      "(the second button is shy)",
+      "(the third button is shy)",
       "Nope. Can't catch it.",
       "It has trust issues.",
       "You're persistent. Hire me instead?",
